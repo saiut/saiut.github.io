@@ -1,6 +1,8 @@
 ---
-title:  "Azure Update Manager のアップデート方法の違い"
+title:  "Azure Update Manager：パッチ適用4方式の違い"
 date:   2024-04-16 14:34:25
+permalink: /aum-update/
+description: "Azure Update Manager のパッチ適用は、手動・自動・スケジュール・ゲスト OS の4方式。違いと設定方法を図付きで紹介します。"
 categories: 運用
 author_profile: false
 tags:
@@ -13,8 +15,9 @@ header:
 
 ## こんなことを書いています
 
-* Update Manager はパッチ更新管理に便利なサービスです
-* パッチ適用のタイミングは様々なパターンがあるので注意
+* Azure Update Manager のパッチ適用は、手動・自動・スケジュール・ゲスト OS の4方式
+* 自分で日時を決めたい場合と、Azure に適用を任せたい場合の違いを整理
+* 設定画面と、再起動・対象 VM の指定方法も図付きで紹介
 
 <!--more-->
 

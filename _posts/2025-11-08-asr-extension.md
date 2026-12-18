@@ -1,6 +1,8 @@
 ---
-title:  "Azure Site Recovery でフェールオーバーしたときは VM 拡張機能を再インストールすることを忘れずに"
+title:  "Azure Site Recovery：フェールオーバー後の AMA 再設定"
 date:   2025-11-08 14:34:25
+permalink: /asr-extension/
+description: "ASR のフェールオーバー後にログが取れない？ Azure Monitor Agent（AMA）の再インストールと、データ収集ルール（DCR）の再登録手順を紹介します。"
 categories: DR
 author_profile: false
 tags:
@@ -12,9 +14,9 @@ header:
 
 ## こんなことを書いています
 
-* ASR のフェールオーバーは拡張機能の移行をサポートしていない
-* AMA でログ取得している場合、フェールオーバー後はログが取得されなくなってしまう
-* AMA の DCR を活用して、VM の再登録などを復旧計画に入れてしまうことを忘れずに
+* Azure Site Recovery（ASR）のフェールオーバー後、VM 拡張機能は移行されない
+* ログが取れないときは、Azure Monitor Agent（AMA）の再インストールとデータ収集ルール（DCR）への再登録を確認
+* 手動で復旧する手順と、復旧計画への組み込み方を紹介
 
 <!--more-->
 

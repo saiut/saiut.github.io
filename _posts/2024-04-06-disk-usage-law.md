@@ -1,6 +1,8 @@
 ---
-title:  "Azure VM のディスク使用量を取得しよう"
+title:  "Azure VM のディスク使用率を確認する方法｜Log Analytics"
 date:   2024-04-06 14:34:25
+permalink: /disk-usage-law/
+description: "Azure VM のディスク使用率・空き容量を、Linux・Windows のゲスト OS から取得。Log Analytics での確認とアラート設定を紹介します。"
 categories: 監視
 author_profile: false
 tags:
@@ -14,8 +16,9 @@ header:
 
 ## こんなことを書いています
 
-* Azure のホストメトリックではディスク使用量/率は取得できない
-* ディスク使用量はカスタムメトリックか Log Analytics にログとして送って取得しよう
+* Azure VM のディスク使用率・空き容量は、ホストメトリックでは取得できない
+* Linux・Windows のゲスト OS から情報を収集し、Log Analytics で確認する方法を紹介
+* 使用率の確認クエリと、アラート設定時の考え方も掲載
 
 <!--more-->
 
@@ -34,6 +37,8 @@ VM ディスクのパフォーマンスをどう考えたらいいのか？に�
 2024/4現在、ディスクの使用量（空き容量）を取得するには、ゲスト VM 側の情報を取得する必要があります。
 
 ## カスタムメトリックを利用する
+
+この節で紹介しているカスタムメトリックは、プレビュー時の方法です。一般提供（GA）されないことが発表されているため、現在の構成では [Azure Monitor のカスタム メトリック（プレビュー）](https://learn.microsoft.com/ja-jp/azure/azure-monitor/essentials/metrics-custom-overview) の最新情報も確認してください。
 
 Azure 基盤側からみたメトリックではなく、ゲスト OS 側で取得できる「カスタムメトリック」を利用することで、ディスクの使用量を取得することが可能です。
 別記事でカスタムメトリックを取得する方法を記載していますので、こちらを参考にしてカスタムメトリックを取得してください。
