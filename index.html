@@ -9,11 +9,13 @@ description: "Azure で検証したことをまとめています。Azure イン
 ---
 
 {% if paginator == nil or paginator.page == 1 %}
-## Azure 運用でよく読まれている記事
-
-Azure の運用や障害対応で役立つ記事をまとめています。
-
-- [Azure Update Manager：パッチ適用4方式の違い](/aum-update/) — 手動・自動・スケジュール・ゲスト OS の設定を比較できます。
-- [Azure VM のディスク使用率を確認する方法](/disk-usage-law/) — Linux・Windows の確認方法と、Log Analytics でのアラート設定を紹介しています。
-- [Azure Site Recovery：フェールオーバー後の AMA 再設定](/asr-extension/) — ログが取れなくなったときの再インストールとデータ収集ルールへの再登録を確認できます。
+<section aria-labelledby="featured-azure">
+  <h2 id="featured-azure">Azure 運用でよく読まれている記事</h2>
+  <p>Azure の運用や障害対応で役立つ記事をまとめています。</p>
+  <ul>
+    <li><a href="/aum-update/">Azure Update Manager：パッチ適用4方式の違い</a> — 手動・自動・スケジュール・ゲスト OS の設定を比較できます。</li>
+    <li><a href="/disk-usage-law/">Azure VM のディスク使用率を確認する方法</a> — Linux・Windows の確認方法と、Log Analytics でのアラート設定を紹介しています。</li>
+    <li><a href="/asr-extension/">Azure Site Recovery：フェールオーバー後の AMA 再設定</a> — ログが取れなくなったときの再インストールとデータ収集ルールへの再登録を確認できます。</li>
+  </ul>
+</section>
 {% endif %}
