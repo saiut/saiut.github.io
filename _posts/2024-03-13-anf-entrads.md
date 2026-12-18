@@ -6,6 +6,8 @@ author_profile: false
 tags:
   - Azure NetApp Files
   - Entra Domain Services
+redirect_from:
+  - /storage/anf-entrads/
 header:
   teaser: /assets/article_images/2024-03-13-anf-entrads/connect-adds.png
 ---

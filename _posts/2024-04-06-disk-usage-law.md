@@ -6,6 +6,8 @@ author_profile: false
 tags:
   - Log Analytics
   - Custom Metrics
+redirect_from:
+  - /monitor/disk-usage-law/
 header:
   teaser: /assets/article_images/2024-04-06-disk-usage-law/linux-custom-metric.png
 ---

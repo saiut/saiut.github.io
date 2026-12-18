@@ -5,6 +5,8 @@ categories: 運用
 author_profile: false
 tags:
   - Azure Update Manager
+redirect_from:
+  - /operation/aum-update/
 header:
   teaser: /assets/article_images/2024-04-16-aum-update/aum-architecture.png
 ---
