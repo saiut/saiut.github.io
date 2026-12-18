@@ -13,7 +13,7 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: saiut.github.io
+title: saiutのAzure技術ブログ
 url: "https://tech.saiut.com"
 email:
 description: >- # this means to ignore newlines until "baseurl:"
@@ -68,7 +68,7 @@ author:
   avatar : "/assets/images/saiut.JPG"
   bio    : "Azure で検証したことをまとめています"
   links:
-    - label: "Website"
+    - label: "LinkedIn"
       icon: "fas fa-fw fa-link"
       url: "https://www.linkedin.com/in/suito/"
     - label: "Twitter"
@@ -83,7 +83,7 @@ author:
 
 footer:
   links:
-    - label: "Website"
+    - label: "LinkedIn"
       icon: "fas fa-fw fa-link"
       url: "https://www.linkedin.com/in/suito/"
     - label: "Twitter"

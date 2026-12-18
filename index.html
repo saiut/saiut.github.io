@@ -4,4 +4,16 @@
 # See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 layout: home
 author_profile: true
+title: "Azure インフラの検証・トラブルシューティング"
+description: "Azure で検証したことをまとめています。Azure インフラ領域の検証や Tips を紹介する技術ブログです。"
 ---
+
+{% if paginator == nil or paginator.page == 1 %}
+## Azure 運用でよく読まれている記事
+
+Azure の運用や障害対応で役立つ記事をまとめています。
+
+- [Azure Update Manager：パッチ適用4方式の違い](/aum-update/) — 手動・自動・スケジュール・ゲスト OS の設定を比較できます。
+- [Azure VM のディスク使用率を確認する方法](/disk-usage-law/) — Linux・Windows の確認方法と、Log Analytics でのアラート設定を紹介しています。
+- [Azure Site Recovery：フェールオーバー後の AMA 再設定](/asr-extension/) — ログが取れなくなったときの再インストールとデータ収集ルールへの再登録を確認できます。
+{% endif %}
